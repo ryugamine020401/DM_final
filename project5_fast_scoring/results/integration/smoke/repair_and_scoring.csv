@@ -1,0 +1,11 @@
+"dataset","method","changed_values","preparation_seconds","scoring_seconds"
+"apple","original",0,0,1.78
+"apple","original_fast",0,0,0.0899999999999999
+"apple","delayed3_reference",8,0.0100000000000007,1.81
+"apple","delayed3_fast",8,0.0199999999999996,0.0899999999999999
+"apple","delayed3_fast_exact",8,0,0.00999999999999979
+"nile","original",0,0,0.17
+"nile","original_fast",0,0,0
+"nile","delayed3_reference",0,0,0.18
+"nile","delayed3_fast",0,0,0
+"nile","delayed3_fast_exact",0,0,0

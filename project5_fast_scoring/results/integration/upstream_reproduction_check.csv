@@ -1,0 +1,15 @@
+"method","column","datasets","max_abs_difference","matches"
+"original","F1",42,3.88578058618805e-16,TRUE
+"original","TP",42,0,TRUE
+"original","FP",42,0,TRUE
+"original","FN",42,0,TRUE
+"original","level",42,0,TRUE
+"original","F1_biased",42,4.44089209850063e-16,TRUE
+"original","covering",42,4.44089209850063e-16,TRUE
+"delayed3_reference","F1",42,4.44089209850063e-16,TRUE
+"delayed3_reference","TP",42,0,TRUE
+"delayed3_reference","FP",42,0,TRUE
+"delayed3_reference","FN",42,0,TRUE
+"delayed3_reference","level",42,0,TRUE
+"delayed3_reference","F1_biased",42,4.44089209850063e-16,TRUE
+"delayed3_reference","covering",42,4.44089209850063e-16,TRUE

@@ -1,0 +1,28 @@
+{
+  "run_id": "20261125_115056",
+  "highres_run_id": "20261125_120710",
+  "local_git_head": "b8e37f980a7bb9f0528fa7ca017bb8d0986681a1",
+  "local_source_md5": {
+    "project0_reproduction/R/cost_functions.R": "a77331fedd011c14c545d7d4a87bd467",
+    "project0_reproduction/R/scoth_scoring_algorithm.R": "b32f5f2cefd7892ddfd258b6fefe09c3",
+    "project0_reproduction/R/scoth_selection_algorithm.R": "8b1783defd4100d983b863c63fb18b3e",
+    "project0_reproduction/R/load_data.R": "d7003e845f5f7c7f52421aa8b54326a7",
+    "project0_reproduction/R/metrics_F1.R": "e27899e24004100b1f4ad33fc2d0d66c",
+    "project0_reproduction/R/metrics_TCPD.R": "4372332841fb97e0bcac6c5ffd4cd02c",
+    "project0_reproduction/R/pipeline_evaluation.R": "84e26ef297847d428c1fb35b2107ffa9",
+    "project5_fast_scoring/R/cost_functions.R": "a77331fedd011c14c545d7d4a87bd467",
+    "project5_fast_scoring/R/scoth_scoring_algorithm.R": "606a191d959f2ca8cfe242ef490199a8",
+    "project5_fast_scoring/R/scoth_selection_algorithm.R": "8f4fabe36a32b467f87a706ffc6a34e7",
+    "project5_fast_scoring/R/scoth_fast_scoring.R": "026d004394e92d4d9b15725ef1c90de4",
+    "project5_fast_scoring/R/delayed_fast.R": "66cdac8ab2c0670be219391c21d11dfe",
+    "project5_fast_scoring/tests/test_integration.R": "dd31afe6a46c7252d7fd3a27995a412f",
+    "project5_fast_scoring/experiments/run_integration_comparison.R": "e252c2f0f3bec85b651a850c50cc142d",
+    "project5_fast_scoring/experiments/summarize_integration_results.R": "42eef17d6692edd35128b3091f48fcd4",
+    "project5_fast_scoring/experiments/benchmark_integration_timing.R": "bb62029d6f384d674be8df2875d710aa",
+    "project5_fast_scoring/experiments/validate_delayed3_provenance.ps1": "10e76b333257d8154fa5874667758bee",
+    "project5_fast_scoring/experiments/compare_existing_methods.R": "323f5b3500304cc7accb6839e1e3d4f6",
+    "project5_fast_scoring/run_delayed_fast.ps1": "cc0a537f747aa92562b7ca45bd38bdac"
+  },
+  "note": "The working-tree source hashes, rather than Git HEAD alone, identify this uncommitted integration.",
+  "completed_checks": ["42 datasets per method", "14 saved-main-metric checks", "4 saved CV checks", "exact combined cut identity across 10080 settings", "current/main/high-resolution source and data hashes"]
+}

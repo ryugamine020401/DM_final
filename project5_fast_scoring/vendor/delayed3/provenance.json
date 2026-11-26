@@ -1,0 +1,122 @@
+{
+    "repository":  "https://github.com/paul33818236/DataMining_Project",
+    "commit":  "f0c887c71b0d3ddb189685ebe8707937b24b71b1",
+    "retrieved_date":  "2026-11-25",
+    "scope":  "Five Delayed3 modules, upstream tests, documentation and small reference tables only. Runtime, package binaries, datasets and intermediate predictions are excluded.",
+    "files":  [
+                  {
+                      "source_path":  "r_extension/refined_costs.R",
+                      "local_path":  "refined_costs.R",
+                      "sha256":  "36e0a1cf2df3812d38fd8bfa3b3f2323288d72f640c0d838fd2bfb5c4001c1cc",
+                      "bytes":  1478
+                  },
+                  {
+                      "source_path":  "r_extension/impulse_linear_cost.R",
+                      "local_path":  "impulse_linear_cost.R",
+                      "sha256":  "ca4f80482c25a50e2d23eb23acf7b1c162763267e56c4dd6aaa248a154ed2c13",
+                      "bytes":  1009
+                  },
+                  {
+                      "source_path":  "r_extension/score_refinements.R",
+                      "local_path":  "score_refinements.R",
+                      "sha256":  "8741a30552896296a2acf77e3a5870022fd89e33d576f4c15d1a29dbdd8a7ce2",
+                      "bytes":  805
+                  },
+                  {
+                      "source_path":  "r_extension/delayed_thresholds.R",
+                      "local_path":  "delayed_thresholds.R",
+                      "sha256":  "28d1778b474a1c93ecab259beeebef0a3958c10a1c677e44e14226bc6305b493",
+                      "bytes":  4091
+                  },
+                  {
+                      "source_path":  "r_extension/cached_cost.R",
+                      "local_path":  "cached_cost.R",
+                      "sha256":  "a8ba6c24d83917661081beb3619b8a0dc11841664a4c6503b3b7f6233a4fb161",
+                      "bytes":  985
+                  },
+                  {
+                      "source_path":  "r_extension/test_refined_costs.R",
+                      "local_path":  "test_refined_costs.R",
+                      "sha256":  "7390388e8644911f1cd5f84af8e7569a0acbc51cdc93cc93b135e66accee431f",
+                      "bytes":  906
+                  },
+                  {
+                      "source_path":  "r_extension/test_impulse_linear_cost.R",
+                      "local_path":  "test_impulse_linear_cost.R",
+                      "sha256":  "4c53284228ce3e82415297c6245dbb2ab6ed16bf6ed7d2f385535a10e312ed56",
+                      "bytes":  974
+                  },
+                  {
+                      "source_path":  "r_extension/test_score_refinements.R",
+                      "local_path":  "test_score_refinements.R",
+                      "sha256":  "6ac5720b5057442b08055c3780a961c4b6c05b93e4472f2e90e7629157c4136c",
+                      "bytes":  520
+                  },
+                  {
+                      "source_path":  "r_extension/test_delayed_thresholds.R",
+                      "local_path":  "test_delayed_thresholds.R",
+                      "sha256":  "9b2bdb776fe79a3fbf0a99fb62b01a6472340ee52fce0ee4fe7f236245d2073d",
+                      "bytes":  1066
+                  },
+                  {
+                      "source_path":  "r_extension/test_cached_cost.R",
+                      "local_path":  "test_cached_cost.R",
+                      "sha256":  "457e33466646a04e6d39bc8e2937dd9220641df4728d353d37ab8404aca11221",
+                      "bytes":  790
+                  },
+                  {
+                      "source_path":  "r_extension/README.md",
+                      "local_path":  "README.md",
+                      "sha256":  "f881420cde40c73a9d724bc160df808c027f97855a465a05d2ef3c2701e412e8",
+                      "bytes":  812
+                  },
+                  {
+                      "source_path":  "THIRD_PARTY_LICENSES.md",
+                      "local_path":  "THIRD_PARTY_LICENSES.md",
+                      "sha256":  "9c85ac6ec6474d097310e00c64883939d2aceaa38e0d839c99298f07bee21566",
+                      "bytes":  2556
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/summary.csv",
+                      "local_path":  "reference_results/summary.csv",
+                      "sha256":  "f3f0c85b3941dd755472eddd16b4111796df01ccb871cdd57e1151498509274c",
+                      "bytes":  644
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/per_dataset.csv",
+                      "local_path":  "reference_results/per_dataset.csv",
+                      "sha256":  "2894e0c2f9c109c70aeadb55c3598e1d73b9c8ea42b1bc556840a09176a3a4f4",
+                      "bytes":  6963
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/fixed_method_cv_summary.csv",
+                      "local_path":  "reference_results/fixed_method_cv_summary.csv",
+                      "sha256":  "4d9dbf0c537b804b23157d4a8f2e547ba4497f211ee3a43927e0db9a317523b2",
+                      "bytes":  304
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/fixed_method_cv_settings.csv",
+                      "local_path":  "reference_results/fixed_method_cv_settings.csv",
+                      "sha256":  "e226a29acf04962b6a60a23e52144fa4ace0a8b63ae166e2e18feb05aaa3ea75",
+                      "bytes":  1106
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/paired_difference.csv",
+                      "local_path":  "reference_results/paired_difference.csv",
+                      "sha256":  "70cc6077cf5c1e5070a07b8269925f08d148d5459969af8059d8703fff72c2c4",
+                      "bytes":  129
+                  },
+                  {
+                      "source_path":  "results/author_vs_latest_r/timing_summary.csv",
+                      "local_path":  "reference_results/timing_summary.csv",
+                      "sha256":  "55a500142492993c06620ed221f08d40e878d0493a5c6f3773c6f1f0dce0fe05",
+                      "bytes":  183
+                  },
+                  {
+                      "source_path":  "experiments/data_folds.csv",
+                      "local_path":  "reference_results/data_folds.csv",
+                      "sha256":  "c600a9791d01131784bf4b70a3945477b328f9120ef5d3659435548071bd68c3",
+                      "bytes":  1119
+                  }
+              ]
+}

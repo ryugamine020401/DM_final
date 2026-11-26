@@ -1,0 +1,2 @@
+# Preserve the pinned vendor bytes so SHA-256 provenance survives Windows clones.
+project5_fast_scoring/vendor/delayed3/** -text

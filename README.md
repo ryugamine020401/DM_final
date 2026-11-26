@@ -132,16 +132,20 @@ DM_final/
 ├── setup/
 │   └── install_packages.R         # 安裝 R 套件
 ├── project0_reproduction/         # 原論文重現基準
-└── project5_fast_scoring/         # 快速計分與分割改良
-    ├── R/                         # 快速演算法、新舊切換與評估程式
-    ├── experiments/               # 重現、正確性與效能比較實驗
-    ├── tests/                     # 原版及改良版單元測試
+└── project5_fast_scoring/         # 快速 SCOTH 與 Delayed3 整合
+    ├── R/                         # 快速引擎、Delayed3 整合與評估程式
+    ├── experiments/               # 原快速版與整合版的實驗腳本
+    ├── tests/                     # 原版、快速版及整合測試
+    ├── vendor/delayed3/            # 固定版本的同組核心模組與對照表
     ├── man/                       # R 函式說明文件
-    ├── results/                   # 比較結果 CSV、圖表與案例說明
+    ├── results/                   # 原快速版結果
+    │   └── integration/           # Delayed3 整合比較與實測報告
     ├── DESCRIPTION                # scoth.fast 套件資訊與依賴
     ├── NAMESPACE                  # 對外提供的函式
     ├── scoth.Rproj                # RStudio 專案設定
-    ├── run_all.ps1                # 一次執行安裝、測試與實驗
+    ├── run_all.ps1                # 原快速版的安裝、測試與八階段實驗
+    ├── run_delayed_fast.ps1        # Delayed3 整合測試與比較入口
+    ├── README.md                  # 整合方法與執行說明
     └── README_original_authors.md # 原作者說明
  
 ```
@@ -151,3 +155,37 @@ DM_final/
 
 ![](project5_fast_scoring/results/runtime_loglog.png)
 ![](project0_reproduction/results/figure_qualitative_results.png)
+
+## Delayed3 與快速引擎整合
+
+`project5_fast_scoring/` 同時保留原快速版流程，並將同組的孤立尖峰修補、
+前兩層候選抑制與第 3 層釋放，接到我們的快速 scoring 與 selection。
+僅保留對方必要的原始碼、測試與小型對照表；沒有搬入其 R runtime、
+套件二進位檔或資料集。
+
+完成上方 R／套件與資料準備後，在 repository 根目錄執行：
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\project5_fast_scoring\run_delayed_fast.ps1
+```
+
+流程比較原版、快速版、Delayed3、cutoff 64 整合版與 exact 整合版，
+涵蓋 42 個資料集、來源分組五折驗證，以及同機重複計時。
+主表使用正確標註選擇 level，固定 level 的驗證結果另外回報。
+原快速版仍使用 `project5_fast_scoring/run_all.ps1`，兩套入口與結果分開保留。
+
+五方法直接對照將我們的速度改善與同組的品質改善分開呈現：
+以相同方法的新舊引擎比較速度，以相同 threshold 的控制結果評估品質差異。
+主表的原版與 Delayed3 使用不同 threshold，兩者的 F1 差異同時包含門檻影響。
+
+- [整合方法與執行說明](project5_fast_scoring/README.md)
+- [五方法直接對照與逐資料集時間表](project5_fast_scoring/results/integration/method_comparison.md)
+- [四組直接比較 CSV](project5_fast_scoring/results/integration/method_pairwise_comparison.csv)
+- [42 個資料集的五方法時間 CSV](project5_fast_scoring/results/integration/timing_methods_by_dataset.csv)
+- [本機實測報告](project5_fast_scoring/results/integration/report.md)
+- [主比較表](project5_fast_scoring/results/integration/summary.csv)
+- [分組五折結果](project5_fast_scoring/results/integration/grouped_cv_summary.csv)
+
+![整合結果](project5_fast_scoring/results/integration/comparison.png)
+
+![五方法直接對照](project5_fast_scoring/results/integration/method_comparison.png)

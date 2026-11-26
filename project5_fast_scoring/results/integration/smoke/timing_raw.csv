@@ -1,0 +1,11 @@
+"dataset","method","repetition","seconds"
+"apple","original_fast",1,0.0300000000000011
+"apple","delayed3_reference",1,1.88
+"apple","delayed3_fast",1,0.0199999999999996
+"apple","delayed3_fast_exact",1,0.0299999999999976
+"apple","original",1,1.91
+"nile","delayed3_reference",1,0.300000000000001
+"nile","delayed3_fast",1,0
+"nile","delayed3_fast_exact",1,0.0199999999999996
+"nile","original",1,0.279999999999998
+"nile","original_fast",1,0

@@ -17,6 +17,5 @@ export(pipeline_summarization_func)
 export(plot_cd_figures)
 export(plot_figure_qualitative_results)
 export(scoth_changes_fast)
-
 export(scoth_recursive_partitions)
 export(scoth_scoring_func)

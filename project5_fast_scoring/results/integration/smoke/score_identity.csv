@@ -1,0 +1,7 @@
+"dataset","reference","candidate","score_identical","max_abs_score_difference"
+"apple","original","original_fast",FALSE,5.55111512312578e-16
+"apple","delayed3_reference","delayed3_fast",FALSE,5.55111512312578e-16
+"apple","delayed3_reference","delayed3_fast_exact",TRUE,0
+"nile","original","original_fast",FALSE,1.94289029309402e-16
+"nile","delayed3_reference","delayed3_fast",FALSE,1.94289029309402e-16
+"nile","delayed3_reference","delayed3_fast_exact",TRUE,0

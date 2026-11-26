@@ -1,0 +1,4 @@
+"reference","candidate","settings","same_cuts","same_partitions","all_cuts_identical"
+"delayed3_reference","delayed3_fast",10080,10080,10080,TRUE
+"delayed3_reference","delayed3_fast_exact",10080,10080,10080,TRUE
+"original","original_fast",10080,10080,10080,TRUE

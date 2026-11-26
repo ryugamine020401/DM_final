@@ -1,0 +1,11 @@
+"threshold","method","datasets","F1_mean","TP_total","FP_total","FN_total"
+0.09,"delayed3_fast",2,0.533333333333333,2,4,0
+0.09,"delayed3_fast_exact",2,0.533333333333333,2,4,0
+0.09,"delayed3_reference",2,0.533333333333333,2,4,0
+0.09,"original",2,0.4,2,6,0
+0.09,"original_fast",2,0.4,2,6,0
+0.1,"delayed3_fast",2,0.583333333333333,2,3,0
+0.1,"delayed3_fast_exact",2,0.583333333333333,2,3,0
+0.1,"delayed3_reference",2,0.583333333333333,2,3,0
+0.1,"original",2,0.45,2,5,0
+0.1,"original_fast",2,0.45,2,5,0

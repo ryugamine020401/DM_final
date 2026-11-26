@@ -9,6 +9,7 @@
 
 # 實驗中間檔（重新執行 main.R、main_fast.R 就會產生）
 **/output-data/
+*.[Rr][Dd][Ss]
 
 # 執行紀錄與摘要檔（內容含本機的資料夾路徑）
 **/logs/

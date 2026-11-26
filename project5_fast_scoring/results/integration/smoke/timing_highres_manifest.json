@@ -1,0 +1,50 @@
+{
+  "run_id": "20261125_095941",
+  "status": "complete",
+  "smoke": true,
+  "started_at_utc": "2026-11-25T01:59:41Z",
+  "updated_at_utc": "2026-11-25T01:59:58Z",
+  "dataset_count": 2,
+  "completed_datasets": 2,
+  "methods": ["original", "original_fast", "delayed3_reference", "delayed3_fast", "delayed3_fast_exact"],
+  "method_thresholds": {
+    "original": 0.1,
+    "original_fast": 0.1,
+    "delayed3_reference": 0.09,
+    "delayed3_fast": 0.09,
+    "delayed3_fast_exact": 0.09
+  },
+  "levels": 10,
+  "timing_repeats": 3,
+  "timer": "Sys.time() with difftime(..., units = 'secs')",
+  "min_batch_seconds": 0.05,
+  "max_batch_calls": 256,
+  "clock_probe": {
+    "samples": 2048,
+    "observed_min_positive_step_seconds": 9.5367e-07,
+    "observed_median_positive_step_seconds": 9.5367e-07,
+    "positive_steps": 2047,
+    "note": "Observed spacing of consecutive Sys.time timestamps; not an estimate of absolute timing accuracy."
+  },
+  "adaptive_rule": "Each repeat starts with one call. Discard pilot batches shorter than the target and double calls up to 256. Retain the final batch elapsed/calls. Slow methods normally retain one call.",
+  "scope": "Every call reconstructs validation, optional whole-series repair, scoring and 10-level selection from raw input. No result/cost cache across calls. Includes function-call and small loop overhead; excludes data loading, metrics, explicit gc, output and plotting.",
+  "aggregation": "Median seconds_per_call over repeats within dataset/method; sum those dataset medians. This is per-call wall time, not CPU time.",
+  "clock_caveat": "Wall clock is not monotonic. Negative/non-finite intervals fail. Batch duration and call count are saved so sub-target retained measurements remain visible.",
+  "R": "R version 4.6.2 (2026-10-29 ucrt)",
+  "platform": "x86_64-w64-mingw32",
+  "teammate_commit": "f0c887c71b0d3ddb189685ebe8707937b24b71b1",
+  "data_md5": "fb33e47f1751ed51c564caccf89c3b58",
+  "source_md5": {
+    "project5_fast_scoring/experiments/benchmark_integration_timing.R": "bb62029d6f384d674be8df2875d710aa",
+    "project5_fast_scoring/R/delayed_fast.R": "66cdac8ab2c0670be219391c21d11dfe",
+    "project0_reproduction/R/cost_functions.R": "a77331fedd011c14c545d7d4a87bd467",
+    "project0_reproduction/R/scoth_scoring_algorithm.R": "b32f5f2cefd7892ddfd258b6fefe09c3",
+    "project0_reproduction/R/scoth_selection_algorithm.R": "8b1783defd4100d983b863c63fb18b3e",
+    "project5_fast_scoring/R/cost_functions.R": "a77331fedd011c14c545d7d4a87bd467",
+    "project5_fast_scoring/R/scoth_scoring_algorithm.R": "606a191d959f2ca8cfe242ef490199a8",
+    "project5_fast_scoring/R/scoth_selection_algorithm.R": "8f4fabe36a32b467f87a706ffc6a34e7",
+    "project5_fast_scoring/R/scoth_fast_scoring.R": "026d004394e92d4d9b15725ef1c90de4",
+    "project5_fast_scoring/vendor/delayed3/refined_costs.R": "f937bab2a297a578f27fa2315f3899e3",
+    "project5_fast_scoring/vendor/delayed3/score_refinements.R": "61c289abefb2b1f778d725ed1ae45f8c"
+  }
+}

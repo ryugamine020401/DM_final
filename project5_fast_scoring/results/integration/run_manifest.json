@@ -1,0 +1,25 @@
+{
+  "run_id": "20261125_115056",
+  "smoke": false,
+  "dataset_count": 42,
+  "methods": ["original", "original_fast", "delayed3_reference", "delayed3_fast", "delayed3_fast_exact"],
+  "thresholds": [0.03, 0.04, 0.05, 0.06, 0.07, 0.08, 0.09, 0.1, 0.11, 0.12, 0.13, 0.14, 0.15, 0.16, 0.17, 0.18, 0.19, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 1],
+  "levels": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
+  "timing_repeats": 3,
+  "teammate_commit": "f0c887c71b0d3ddb189685ebe8707937b24b71b1",
+  "R": "R version 4.6.2 (2026-10-29 ucrt)",
+  "data_md5": {
+    "kpis.RDS": "fb33e47f1751ed51c564caccf89c3b58",
+    "annotations.json": "a24ab3bf54752827aba436e374835c63"
+  },
+  "source_md5": {
+    "R/delayed_fast.R": "66cdac8ab2c0670be219391c21d11dfe",
+    "experiments/run_integration_comparison.R": "e252c2f0f3bec85b651a850c50cc142d",
+    "tests/test_integration.R": "dd31afe6a46c7252d7fd3a27995a412f",
+    "vendor/delayed3/refined_costs.R": "f937bab2a297a578f27fa2315f3899e3",
+    "vendor/delayed3/score_refinements.R": "61c289abefb2b1f778d725ed1ae45f8c",
+    "vendor/delayed3/delayed_thresholds.R": "eeb3a5db73a8767fcf4dd5b1ef4442f3"
+  },
+  "protocol": "Main table: fixed method thresholds; ground-truth-selected best level 0:10. FixedLevel CV learns threshold and level on training source groups only. Previously inspected benchmark: exploratory internal validation.",
+  "timing_scope": "Same process, 3 repeats by default, rotated method order, per-dataset medians; raw input through repair/scoring/10-level selection; excludes metrics/loading/output and cost memoization."
+}

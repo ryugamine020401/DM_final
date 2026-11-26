@@ -1,0 +1,114 @@
+{
+    "date":  "2026-11-25",
+    "layout":  "project5_fast_scoring",
+    "measurement_run_id":  "20261125_091541",
+    "highres_measurement_run_id":  "20261125_092508",
+    "numerical_tables_preserved":  19,
+    "verification":  "42 datasets x 3 fast branches, 24 thresholds x 10 levels each: scores, repaired series, costs, cuts, partitions and gains match the retained run exactly.",
+    "timing_recomputed":  false,
+    "source_components":  [
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "R/delayed_fast.R",
+                                  "measurement_md5":  "4182c835947aefa1ee3cf98107757bec",
+                                  "relocated_md5":  "66cdac8ab2c0670be219391c21d11dfe"
+                              },
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "experiments/run_integration_comparison.R",
+                                  "measurement_md5":  "e12c2f6e0ba67a928b11dca003621620",
+                                  "relocated_md5":  "e252c2f0f3bec85b651a850c50cc142d"
+                              },
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "tests/test_integration.R",
+                                  "measurement_md5":  "bdb90b91b29f5e3c5897eab59311962e",
+                                  "relocated_md5":  "dd31afe6a46c7252d7fd3a27995a412f"
+                              },
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "vendor/delayed3/refined_costs.R",
+                                  "measurement_md5":  "f937bab2a297a578f27fa2315f3899e3",
+                                  "relocated_md5":  "f937bab2a297a578f27fa2315f3899e3"
+                              },
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "vendor/delayed3/score_refinements.R",
+                                  "measurement_md5":  "61c289abefb2b1f778d725ed1ae45f8c",
+                                  "relocated_md5":  "61c289abefb2b1f778d725ed1ae45f8c"
+                              },
+                              {
+                                  "measurement":  "run_manifest.json",
+                                  "component":  "vendor/delayed3/delayed_thresholds.R",
+                                  "measurement_md5":  "eeb3a5db73a8767fcf4dd5b1ef4442f3",
+                                  "relocated_md5":  "eeb3a5db73a8767fcf4dd5b1ef4442f3"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/experiments/benchmark_integration_timing.R",
+                                  "measurement_md5":  "9a1f8b3060823e50c9c959cf5839e368",
+                                  "relocated_md5":  "bb62029d6f384d674be8df2875d710aa"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/R/delayed_fast.R",
+                                  "measurement_md5":  "4182c835947aefa1ee3cf98107757bec",
+                                  "relocated_md5":  "66cdac8ab2c0670be219391c21d11dfe"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project0_reproduction/R/cost_functions.R",
+                                  "measurement_md5":  "a77331fedd011c14c545d7d4a87bd467",
+                                  "relocated_md5":  "a77331fedd011c14c545d7d4a87bd467"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project0_reproduction/R/scoth_scoring_algorithm.R",
+                                  "measurement_md5":  "b32f5f2cefd7892ddfd258b6fefe09c3",
+                                  "relocated_md5":  "b32f5f2cefd7892ddfd258b6fefe09c3"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project0_reproduction/R/scoth_selection_algorithm.R",
+                                  "measurement_md5":  "8b1783defd4100d983b863c63fb18b3e",
+                                  "relocated_md5":  "8b1783defd4100d983b863c63fb18b3e"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/R/cost_functions.R",
+                                  "measurement_md5":  "a77331fedd011c14c545d7d4a87bd467",
+                                  "relocated_md5":  "a77331fedd011c14c545d7d4a87bd467"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/R/scoth_scoring_algorithm.R",
+                                  "measurement_md5":  "606a191d959f2ca8cfe242ef490199a8",
+                                  "relocated_md5":  "606a191d959f2ca8cfe242ef490199a8"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/R/scoth_selection_algorithm.R",
+                                  "measurement_md5":  "8f4fabe36a32b467f87a706ffc6a34e7",
+                                  "relocated_md5":  "8f4fabe36a32b467f87a706ffc6a34e7"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/R/scoth_fast_scoring.R",
+                                  "measurement_md5":  "026d004394e92d4d9b15725ef1c90de4",
+                                  "relocated_md5":  "026d004394e92d4d9b15725ef1c90de4"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/vendor/delayed3/refined_costs.R",
+                                  "measurement_md5":  "f937bab2a297a578f27fa2315f3899e3",
+                                  "relocated_md5":  "f937bab2a297a578f27fa2315f3899e3"
+                              },
+                              {
+                                  "measurement":  "timing_highres_manifest.json",
+                                  "component":  "project5_fast_scoring/vendor/delayed3/score_refinements.R",
+                                  "measurement_md5":  "61c289abefb2b1f778d725ed1ae45f8c",
+                                  "relocated_md5":  "61c289abefb2b1f778d725ed1ae45f8c"
+                              }
+                          ],
+    "note":  "Only file locations, script names, result/cache folders and corresponding documentation changed. Original measurement manifests remain in the ignored local output-data snapshot."
+}
